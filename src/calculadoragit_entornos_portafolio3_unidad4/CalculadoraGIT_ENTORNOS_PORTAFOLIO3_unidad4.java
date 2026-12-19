@@ -17,7 +17,11 @@ public class CalculadoraGIT_ENTORNOS_PORTAFOLIO3_unidad4 {
         int a = 10;
         int b = 5;
         int suma = a + b;
+        int resta = a - b;
+        int multiplicacion = a * b;
         System.out.printf("La suma es: %d ",suma);
+        System.out.printf("\n La resta es: %d", resta);
+        System.out.printf("\n La multiplicación es: %d", multiplicacion);
     }
     
 }
